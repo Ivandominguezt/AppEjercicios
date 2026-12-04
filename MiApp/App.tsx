@@ -1,13 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View, Alert } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>MI PERFIL</Text>
-      <Text>Nombre: Ivan Dominguez</Text>
-      <Text>Curso: Segundo BGU</Text>
-      <Text>Especialidad: Desarrollo de Software</Text>
+      <Text>Presiona el botón para recibir un saludo</Text>
+      <button title="Saludar" onPress={() => Alert.alert('Hola :D', 'Bienvenido a mi aplicación')}/>
     </View>
   );
 }
