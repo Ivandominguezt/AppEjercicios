@@ -4,14 +4,11 @@ import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View>
-    <Text style={styles.titulo}>EDUAPP</Text>
-      <Text>Menú principal</Text>
-      <Button title="Mis cursos"
-        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')} />
-      <Button title="Tareas"
-        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')} />
-      <Button title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')} />
+    <Text style={styles.titulo}>Unidad Educativa Técnico Salesiano</Text>
+    <Text>¡Bienvenid@ a mi aplicacion!</Text>
+    <Button title="Oferta Académica" onPress={() => Alert.alert('Esta es una oferta académica')}/>
+    <Button title="Horarios" onPress={() => Alert.alert('Estos son los horarios')}/>
+    <Button title="Contacto" onPress={() => Alert.alert('Esto es un contacto')}/>
     </View>
   );
 }
