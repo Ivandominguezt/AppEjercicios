@@ -4,8 +4,10 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Bienvenidos a mi app</Text>
-      <Text>Estoy aprendiendo React Native</Text>
+      <Text style={styles.titulo}>MI PERFIL</Text>
+      <Text>Nombre: Ivan Dominguez</Text>
+      <Text>Curso: Segundo BGU</Text>
+      <Text>Especialidad: Desarrollo de Software</Text>
     </View>
   );
 }
@@ -16,5 +18,9 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  titulo: {
+    backgroundColor: '#FF0000',
+    fontWeight: 'bold',
   },
 });
